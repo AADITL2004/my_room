@@ -1,0 +1,31 @@
+{
+  "name": "a-little-world-of-mine",
+  "version": "0.2.0",
+  "description": "A little world of mine: an interactive pixel-art 3D room (Stage 2 blockout)",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "npx serve out",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@fontsource/atkinson-hyperlegible": "^5.3.1",
+    "@fontsource/silkscreen": "^5.3.1",
+    "@react-three/drei": "^10.7.9",
+    "@react-three/fiber": "^9.8.2",
+    "gsap": "^3.15.1",
+    "motion": "^15.0.3",
+    "next": "^15.5.31",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "three": "^0.187.0",
+    "zustand": "^5.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/three": "^0.187.0",
+    "typescript": "5.9"
+  },
+  "private": true
+}
